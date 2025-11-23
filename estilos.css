@@ -1,0 +1,125 @@
+	* {
+    	box-sizing: border-box;
+    	margin: 0;
+        padding: 0;
+    	}
+    	
+        body, html {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+            	width: 100%;
+            	height: 100vh;
+            	background: url('fondo-login.png') no-repeat center center fixed;
+            	background-size: cover;
+            	font-family: Arial, sans-serif;
+            	box-sizing: border-box;
+        }
+
+        .container {
+            background: rgba(255, 255, 255);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 350px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: auto 0;
+        }
+
+        .logo {
+            width: 200px;
+            margin-bottom: 30px;
+        }
+
+        .text-bold {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .password-container {
+            position: relative;
+            width: 100%;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .form-checkbox {
+            margin: 20px 0;
+        }
+
+        .form-button {
+            background-color: #0097a8; 
+            border: none;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            width: 100%;
+        }
+        
+        #loginForm{
+        	width: 280px;
+        }
+        
+        header {
+        width: 100%;
+        height: 60px;
+        display: flex;
+        justify-content: space-between;
+        aling-items: center;
+        padding-rigth: 10px;
+        background-color: white;
+        margin-bottom: 40px;
+        }
+        
+        .hdr-lg {
+        width: 200px;
+        }
+        
+        .botones {
+        max-width: 350px;
+        }
+        
+/* HTML: <div class="loader"></div> */
+.loader {
+  width: 50px;
+  padding: 8px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #0097a8;
+  --_m: 
+    conic-gradient(#0000 10%,#000),
+    linear-gradient(#000 0 0) content-box;
+  -webkit-mask: var(--_m);
+          mask: var(--_m);
+  -webkit-mask-composite: source-out;
+          mask-composite: subtract;
+  animation: l3 1s infinite linear;
+}
+@keyframes l3 {to{transform: rotate(1turn)}}
